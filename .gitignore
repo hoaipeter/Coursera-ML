@@ -87,3 +87,5 @@ acs-*.bib
 
 # listings
 *.lol
+config.bat
+node_modules
